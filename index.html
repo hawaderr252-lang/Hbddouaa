@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد ميلاد سعيد دعدع 🎉</title>
+    <style>
+        /* 1. استيراد خط عربي جميل من جوجل */
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap');
+
+        /* 2. تصميم خلفية الصفحة بالكامل وتلوينها */
+        body {
+            margin: 0;
+            padding: 0;
+            display: block; /* جعل العناصر تتدفق بشكل طبيعي */
+            min-height: 100vh;
+            /* خلفية متدرجة الألوان مريحة ومبهجة */
+            background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 50%, #b5e2fa 100%);
+            font-family: 'Tajawal', sans-serif;
+            overflow-x: hidden; /* منع التمرير العرضي */
+            position: relative;
+        }
+
+        /* 3. تصميم بطاقة التهنئة البيضاء التي في المنتصف */
+        .card {
+            background: rgba(255, 255, 255, 0.85); /* لون أبيض شفاف يعطي تأثير زجاجي */
+            border-radius: 24px; /* زوايا دائرية ناعمة */
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); /* ظل خفيف يعطي بعداً للبطاقة */
+            max-width: 450px;
+            margin: 10vh auto; /* ليتوسط الصفحة تلقائياً من الأعلى والأسفل */
+            width: 90%;
+            border: 2px solid #fff;
+            animation: fadeIn 1.5s ease-out; /* حركة ظهور ناعمة عند فتح الصفحة */
+        }
+
+        /* حركة الظهور الفجائي للبطاقة */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 4. حركة إيموجي الكعكة (القفز لأعلى وأسفل) */
+        .icon {
+            font-size: 4.5rem;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* 5. تصميم العناوين والنصوص */
+        h1 {
+            color: #ff477e; /* لون وردي جذاب */
+            font-weight: 900;
+            font-size: 2.2rem;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* شارة "أفضل أدمن في الكون" */
+        .admin-badge {
+            background: linear-gradient(45deg, #ff7096, #ff477e);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            animation: pulse 1.5s infinite; /* حركة نبض مستمرة لجذب الانتباه */
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        p {
+            color: #4a4a4a;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .wishes {
+            font-weight: bold;
+            color: #2a9d8f;
+            font-size: 1.3rem;
+        }
+
+        /* 6. تصميم قصاصات الورق المتطايرة (المفاجأة) */
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            animation: drop infinite ease-in-out;
+            opacity: 0.8;
+            z-index: 1;
+        }
+
+        @keyframes drop {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+        const colors = ['#ff477e', '#ff7096', '#ff85a1', '#fbb1bd', '#70d6ff', '#ffd166', '#06d6a0'];
+        for (let i = 0; i < 50; i++) {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti');
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.width = confetti.style.height = Math.random() * 8 + 5 + 'px';
+            confetti.style.animationDelay = Math.random() * 5 + 's';
+            document.body.appendChild(confetti);
+        }
+    </script>
+
+    <div class="card" style="position: relative; z-index: 10;">
+        <div class="icon">🎂🎈</div>
+        <h1>كل عام وأنتِ بخير يا دعدع!</h1>
+        <div class="admin-badge">👑 أفضل أدمن في الكون</div>
+        <p>
+            بمناسبة عيد ميلادكِ، نتمنى لكِ سنة مليئة بالنجاح، السعادة، وتحقيق كل الطموحات. شكراً لكونكِ دائماً الأفضل والأروع! ✨
+        </p>
+        <p class="wishes">Happy Birthday!! 🎉💖</p>
+    </div>
+
+</body>
+  </html>
